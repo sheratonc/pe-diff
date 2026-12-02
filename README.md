@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub><b>Toolkit:</b> <a href="https://github.com/sheratonc/pe-walker">pe-walker</a> · <b>pe-diff</b> · <a href="https://github.com/sheratonc/rtti-dump">rtti-dump</a> · <a href="https://github.com/sheratonc/vtable-dump">vtable-dump</a> · <a href="https://github.com/sheratonc/pattern-scan">pattern-scan</a> · <a href="https://github.com/sheratonc/unwind-map">unwind-map</a></sub>
+  <sub><b>Toolkit:</b> <a href="https://github.com/sheratonc/pe-walker">pe-walker</a> · <b>pe-diff</b> · <a href="https://github.com/sheratonc/rtti-dump">rtti-dump</a> · <a href="https://github.com/sheratonc/vtable-dump">vtable-dump</a> · <a href="https://github.com/sheratonc/pattern-scan">pattern-scan</a> · <a href="https://github.com/sheratonc/unwind-map">unwind-map</a> · <a href="https://github.com/sheratonc/rich-header">rich-header</a> · <a href="https://github.com/sheratonc/insn-len">insn-len</a> · <a href="https://github.com/sheratonc/clr-meta">clr-meta</a></sub>
 </p>
 
 `pe-diff` compares two Portable Executable files and reports what changed in their structure: headers, sections, imported DLLs and functions, and exports. Byte-level diffs drown in noise from addresses that shift with every rebuild; `pe-diff` shows the changes the loader and the linker care about. It exits non-zero when anything differs, so it can gate a CI pipeline.
